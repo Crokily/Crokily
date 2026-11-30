@@ -24,14 +24,14 @@ Researching agents at the frontier and putting them to work in small businesses.
 
 ### Recent releases
 <!-- releases starts -->
+- [pi-durable-bot v0.8.13](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.13) · 2026-11-29
 - [pi-durable-bot v0.8.11](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.11) · 2026-11-26
-- [pi-durable-bot v0.8.10](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.10) · 2026-11-24
-- [pi-durable-bot v0.8.9](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.9) · 2026-11-23
 - [pi-discord-gateway v2.1.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v2.1.0) · 2026-09-27
 - [pi-discord-gateway v2.0.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v2.0.0) · 2026-09-14
 - [herdr-lazygit v0.4.0](https://github.com/Crokily/herdr-lazygit/releases/tag/v0.4.0) · 2026-09-14
 - [herdr-lazygit v0.3.0](https://github.com/Crokily/herdr-lazygit/releases/tag/v0.3.0) · 2026-07-17
 - [pi-discord-gateway v1.7.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v1.7.0) · 2026-07-17
+- [pi-tag v0.2.1](https://github.com/Crokily/pi-tag/releases/tag/v0.2.1) · 2026-07-12
 <!-- releases ends -->
 
 More on [coly.cc](https://coly.cc) · [LinkedIn](https://www.linkedin.com/in/crokily) · [X](https://x.com/Crokily_)
