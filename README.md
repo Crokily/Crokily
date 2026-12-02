@@ -24,14 +24,14 @@ Researching agents at the frontier and putting them to work in small businesses.
 
 ### Recent releases
 <!-- releases starts -->
-- [pi-durable-bot v0.8.14](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.14) · 2026-12-01
-- [pi-durable-bot v0.8.13](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.13) · 2026-11-29
+- [pi-durable-bot v0.8.16](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.16) · 2026-12-02
+- [pi-agy v0.1.2](https://github.com/Crokily/pi-agy/releases/tag/v0.1.2) · 2026-12-02
+- [pi-agy v0.1.1](https://github.com/Crokily/pi-agy/releases/tag/v0.1.1) · 2026-12-01
+- [pi-durable-bot v0.8.15](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.8.15) · 2026-12-01
 - [pi-discord-gateway v2.1.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v2.1.0) · 2026-09-27
 - [pi-discord-gateway v2.0.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v2.0.0) · 2026-09-14
 - [herdr-lazygit v0.4.0](https://github.com/Crokily/herdr-lazygit/releases/tag/v0.4.0) · 2026-09-14
 - [herdr-lazygit v0.3.0](https://github.com/Crokily/herdr-lazygit/releases/tag/v0.3.0) · 2026-07-17
-- [pi-discord-gateway v1.7.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v1.7.0) · 2026-07-17
-- [pi-tag v0.2.1](https://github.com/Crokily/pi-tag/releases/tag/v0.2.1) · 2026-07-12
 <!-- releases ends -->
 
 More on [coly.cc](https://coly.cc) · [LinkedIn](https://www.linkedin.com/in/crokily) · [X](https://x.com/Crokily_)
