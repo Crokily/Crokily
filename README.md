@@ -24,9 +24,9 @@ Researching agents at the frontier and putting them to work in small businesses.
 
 ### Recent releases
 <!-- releases starts -->
+- [pi-durable-bot v0.9.9](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.9) · 2026-12-19
 - [pi-durable-bot v0.9.8](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.8) · 2026-12-17
 - [pi-durable-bot v0.9.7](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.7) · 2026-12-15
-- [pi-durable-bot v0.9.6](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.6) · 2026-12-14
 - [pi-agy v0.1.3](https://github.com/Crokily/pi-agy/releases/tag/v0.1.3) · 2026-12-04
 - [pi-agy v0.1.2](https://github.com/Crokily/pi-agy/releases/tag/v0.1.2) · 2026-12-02
 - [pi-agy v0.1.1](https://github.com/Crokily/pi-agy/releases/tag/v0.1.1) · 2026-12-01
