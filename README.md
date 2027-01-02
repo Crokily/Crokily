@@ -24,6 +24,7 @@ Researching agents at the frontier and putting them to work in small businesses.
 
 ### Recent releases
 <!-- releases starts -->
+- [pi-durable-bot v0.9.17](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.17) · 2027-01-01
 - [pi-durable-bot v0.9.16](https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.16) · 2026-12-29
 - [pi-agy v0.1.5](https://github.com/Crokily/pi-agy/releases/tag/v0.1.5) · 2026-12-26
 - [pi-agy v0.1.4](https://github.com/Crokily/pi-agy/releases/tag/v0.1.4) · 2026-12-22
@@ -31,7 +32,6 @@ Researching agents at the frontier and putting them to work in small businesses.
 - [pi-discord-gateway v2.1.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v2.1.0) · 2026-09-27
 - [pi-discord-gateway v2.0.0](https://github.com/Crokily/pi-discord-gateway/releases/tag/v2.0.0) · 2026-09-14
 - [herdr-lazygit v0.4.0](https://github.com/Crokily/herdr-lazygit/releases/tag/v0.4.0) · 2026-09-14
-- [herdr-lazygit v0.3.0](https://github.com/Crokily/herdr-lazygit/releases/tag/v0.3.0) · 2026-07-17
 <!-- releases ends -->
 
 More on [coly.cc](https://coly.cc) · [LinkedIn](https://www.linkedin.com/in/crokily) · [X](https://x.com/Crokily_)
